@@ -1,0 +1,14 @@
+# Obsolete files removed by apply_update.py
+manuscript/Paper2_Optics_Express_Manuscript.docx
+figures/figure1_multilayer_geometry_scaling.pdf
+figures/figure1_multilayer_geometry_scaling.png
+figures/figure2_cross_architecture_dimensions.pdf
+figures/figure2_cross_architecture_dimensions.png
+figures/figure3_intrinsic_dimension_stability_revised.pdf
+figures/figure3_intrinsic_dimension_stability_revised.png
+figures/figure4_dnn_learning_curves.pdf
+figures/figure4_dnn_learning_curves.png
+figures/figure5_geometry_learning_robustness.pdf
+figures/figure5_geometry_learning_robustness.png
+figures/figure6_dnn_capacity_curves.pdf
+figures/figure6_dnn_capacity_curves.png

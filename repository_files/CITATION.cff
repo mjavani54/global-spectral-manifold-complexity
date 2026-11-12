@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code or the frozen results, please cite the associated manuscript and this software release."
+title: "Global spectral manifold complexity tracks neural-surrogate learning difficulty across nanophotonic datasets"
+type: software
+authors:
+  - family-names: "Javani"
+    given-names: "Mohammad H."
+affiliation: "Clark Atlanta University"
+version: "1.0.0"
+date-released: "2026-11-05"
+repository-code: "https://github.com/mjavani54/global-spectral-manifold-complexity"
+license: MIT
+keywords:
+  - nanophotonics
+  - neural surrogate
+  - intrinsic dimension
+  - principal component analysis
+  - learning curves
+  - sample efficiency
+preferred-citation:
+  type: article
+  title: "Global spectral manifold complexity tracks neural-surrogate learning difficulty across nanophotonic datasets"
+  authors:
+    - family-names: "Javani"
+      given-names: "Mohammad H."
+  journal: "Journal of Optics"
+  notes: "Manuscript prepared for submission; add the publication year, volume, pages, and DOI after publication."
+
